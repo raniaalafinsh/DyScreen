@@ -1,0 +1,17 @@
+{
+  "name": "dyscreen-react",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node --preserve-symlinks --preserve-symlinks-main build.mjs",
+    "start": "node --preserve-symlinks --preserve-symlinks-main server.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.0"
+  }
+}

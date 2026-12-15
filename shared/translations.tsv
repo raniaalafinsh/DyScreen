@@ -1,0 +1,189 @@
+Home|בית|الرئيسية
+About us|אודות|من نحن
+Try|נסו|جرّب
+Interface language|שפת הממשק|لغة الواجهة
+Skip to content|דילוג לתוכן|تخطّي إلى المحتوى
+Main navigation|ניווט ראשי|التنقّل الرئيسي
+DyScreen home|דף הבית של DyScreen|صفحة DyScreen الرئيسية
+SCE - Shamoon College of Engineering|SCE - המכללה האקדמית להנדסה ע״ש סמי שמעון|SCE - كلية سامي شمعون للهندسة
+Department of Software Engineering|המחלקה להנדסת תוכנה|قسم هندسة البرمجيات
+Explore your handwriting difficulties|גלו את הקשיים בכתב היד שלכם|استكشف صعوبات خطّك
+Welcome to|ברוכים הבאים אל|مرحبًا بك في
+Welcome to DyScreen|ברוכים הבאים ל־DyScreen|مرحبًا بك في DyScreen
+Explore handwriting patterns through deep learning.|חקרו דפוסי כתב יד באמצעות למידה עמוקה.|استكشف أنماط الخطّ باستخدام التعلّم العميق.
+Choose the language of your sample to get started.|בחרו את שפת דוגמת כתב היד כדי להתחיל.|اختر لغة عيّنة الخطّ للبدء.
+Deep learning|למידה עמוקה|التعلّم العميق
+6 Metrics|6 מדדים|6 مقاييس
+Heatmap|מפת חום|خريطة حرارية
+Model score|ציון המודל|درجة النموذج
+What language is the handwriting?|באיזו שפה כתובה הדוגמה?|ما لغة عيّنة الخطّ؟
+Hebrew|עברית|العبرية
+Arabic|ערבית|العربية
+Arabic analysis is not available yet. You can preview your sample here; it will not be sent to the Hebrew model.|ניתוח בערבית עדיין אינו זמין. אפשר לצפות בדוגמה כאן; היא לא תישלח למודל העברי.|التحليل بالعربية غير متاح بعد. يمكنك معاينة العيّنة هنا؛ ولن تُرسل إلى النموذج العبري.
+Upload image|העלאת תמונה|رفع صورة
+Choose a photo, scan, or drag and drop a handwriting sample|בחרו צילום, סריקה או גררו לכאן דוגמת כתב יד|اختر صورة أو مسحًا ضوئيًا أو اسحب عيّنة خطّ وأفلتها هنا
+Choose Hebrew or Arabic above to continue|בחרו עברית או ערבית למעלה כדי להמשיך|اختر العبرية أو العربية أعلاه للمتابعة
+JPG or PNG, up to 10 MB. No identifying details.|JPG או PNG, עד 10 MB. ללא פרטים מזהים.|JPG أو PNG، حتى 10 MB. دون تفاصيل تعريفية.
+handwriting sample|דוגמת כתב יד|عيّنة خطّ
+Change image|החלפת תמונה|تغيير الصورة
+Selected handwriting sample|דוגמת כתב היד שנבחרה|عيّنة الخطّ المختارة
+Analyzing sample...|מנתחים את הדוגמה...|جارٍ تحليل العيّنة...
+Arabic analysis coming later|ניתוח בערבית יתווסף בהמשך|التحليل بالعربية سيتاح لاحقًا
+Analyze sample|ניתוח הדוגמה|تحليل العيّنة
+Need a handwriting sample?|צריכים דוגמת כתב יד?|تحتاج إلى عيّنة خطّ؟
+Copy this reference paragraph on blank white paper, then upload a clear photo.|העתיקו את הפסקה על דף לבן חלק והעלו צילום ברור.|انسخ الفقرة على ورقة بيضاء غير مسطّرة، ثم ارفع صورة واضحة.
+Generating the model score, measurements, and heatmap.|מפיקים את ציון המודל, המדדים ומפת החום.|جارٍ إعداد درجة النموذج والمقاييس والخريطة الحرارية.
+Analyzing handwriting|מנתחים את כתב היד|جارٍ تحليل الخطّ
+Our model is processing your sample...|המודל מעבד את הדוגמה שלכם...|يعالج النموذج عيّنتك...
+Analysis in progress|הניתוח מתבצע|التحليل قيد التنفيذ
+Image submitted|התמונה נשלחה|تم إرسال الصورة
+Waiting for model analysis and visual explanations|ממתינים לניתוח המודל ולהסברים החזותיים|بانتظار تحليل النموذج والتفسيرات البصرية
+Results will appear when processing is complete|התוצאות יוצגו בסיום העיבוד|ستظهر النتائج عند اكتمال المعالجة
+Research use only. The model output does not replace professional evaluation.|לשימוש מחקרי בלבד. פלט המודל אינו מחליף הערכה מקצועית.|للاستخدام البحثي فقط. لا تحلّ مخرجات النموذج محلّ التقييم المهني.
+Research output only. This model score is not a clinical probability or diagnosis.|פלט מחקרי בלבד. ציון המודל אינו הסתברות קלינית או אבחון.|مخرجات بحثية فقط. درجة النموذج ليست احتمالًا سريريًا أو تشخيصًا.
+ANALYSIS RESULTS|תוצאות הניתוח|نتائج التحليل
+Analysis results|תוצאות הניתוח|نتائج التحليل
+Above the model classification cutoff|מעל סף הסיווג של המודל|أعلى من عتبة تصنيف النموذج
+Below the model classification cutoff|מתחת לסף הסיווג של המודל|أقلّ من عتبة تصنيف النموذج
+A low score cannot rule out dysgraphia. Interpret this sample alongside the model's limitations.|ציון נמוך אינו שולל דיסגרפיה. יש לפרש את התוצאה בהתחשב במגבלות המודל.|الدرجة المنخفضة لا تستبعد عسر الكتابة. يجب تفسير العيّنة في ضوء حدود النموذج.
+Model output|פלט המודל|مخرجات النموذج
+Metrics analyzed|מדדים שנותחו|المقاييس المحلّلة
+Visual analysis|ניתוח חזותי|التحليل البصري
+Annotated sample|דוגמה מסומנת|عيّنة مع علامات
+Grad-CAM heatmap|מפת חום Grad-CAM|خريطة Grad-CAM الحرارية
+Detected words and baselines|מילים וקווי בסיס שזוהו|الكلمات وخطوط الأساس المكتشفة
+Warmer colors show regions contributing more strongly to the model score.|צבעים חמים מסמנים אזורים שתורמים יותר לציון המודל.|تشير الألوان الدافئة إلى مناطق تساهم أكثر في درجة النموذج.
+Lower contribution|תרומה נמוכה יותר|مساهمة أقلّ
+Higher contribution|תרומה גבוהה יותר|مساهمة أكبر
+Blue boxes mark words above the baseline, yellow boxes mark words below it, and red boxes mark other detected words. Green lines mark detected baselines.|מסגרות כחולות מסמנות מילים מעל קו הבסיס, צהובות מתחתיו ואדומות מילים אחרות שזוהו. קווים ירוקים מסמנים קווי בסיס שזוהו.|تحدّد الإطارات الزرقاء كلمات فوق خطّ الأساس، والصفراء كلمات تحته، والحمراء كلمات أخرى مكتشفة. وتحدّد الخطوط الخضراء خطوط الأساس المكتشفة.
+Handwriting metrics|מדדי כתב יד|مقاييس الخطّ
+New analysis|ניתוח חדש|تحليل جديد
+Detected lines|שורות שזוהו|الأسطر المكتشفة
+Total words|סך המילים|مجموع الكلمات
+Words above baseline|מילים מעל קו הבסיס|كلمات فوق خطّ الأساس
+Words below baseline|מילים מתחת לקו הבסיס|كلمات تحت خطّ الأساس
+Word gaps|רווחים בין מילים|المسافات بين الكلمات
+Large word gaps|רווחים גדולים בין מילים|المسافات الكبيرة بين الكلمات
+ABOUT DYSCREEN|אודות DYSCREEN|عن DYSCREEN
+Every line has a story.|לכל שורה יש סיפור.|لكلّ سطر حكاية.
+We look a little closer.|מסתכלים קצת יותר מקרוב.|ننظر عن قرب أكثر.
+DyScreen lets you explore handwriting patterns through image analysis and deep learning. Upload a sample to view visual measurements, a heatmap, and a research model score. Hebrew analysis is available; Arabic support is in development.|DyScreen מאפשרת לחקור דפוסי כתב יד באמצעות ניתוח תמונות ולמידה עמוקה. העלו דוגמה כדי לצפות במדדים חזותיים, במפת חום ובציון מודל מחקרי. ניתוח בעברית זמין; התמיכה בערבית נמצאת בפיתוח.|تتيح DyScreen استكشاف أنماط الخطّ من خلال تحليل الصور والتعلّم العميق. ارفع عيّنة لعرض مقاييس بصرية وخريطة حرارية ودرجة نموذج بحثي. التحليل بالعبرية متاح؛ ودعم العربية قيد التطوير.
+01 / UNDERSTANDING DYSGRAPHIA|01 / להבין דיסגרפיה|01 / فهم عسر الكتابة
+What are learning disabilities?|מהן לקויות למידה?|ما هي صعوبات التعلّم؟
+Learning disabilities involve persistent difficulties with specific learning skills, such as reading, writing, or mathematics. Each person has a different combination of strengths and support needs.|לקויות למידה מתבטאות בקשיים מתמשכים במיומנויות מסוימות, כגון קריאה, כתיבה או חשבון. לכל אדם שילוב שונה של חוזקות וצורכי תמיכה.|تتضمّن صعوبات التعلّم صعوبات مستمرّة في مهارات محدّدة، مثل القراءة أو الكتابة أو الرياضيات. ولكلّ شخص نقاط قوة واحتياجات دعم مختلفة.
+What is dysgraphia?|מהי דיסגרפיה?|ما هو عسر الكتابة؟
+Dysgraphia describes difficulties with handwriting and written expression. Forming letters, arranging writing on a page, or putting thoughts into words can require considerable effort. It is more than a question of neat handwriting.|דיסגרפיה מתארת קשיים בכתב יד ובהבעה בכתב. עיצוב אותיות, ארגון הכתיבה על הדף או ניסוח מחשבות עשויים לדרוש מאמץ רב. הקושי אינו מסתכם בכתב יד מסודר.|يصف عسر الكتابة صعوبات في الخطّ والتعبير الكتابي. فقد يتطلّب تشكيل الحروف أو ترتيب الكتابة على الصفحة أو تحويل الأفكار إلى كلمات جهدًا كبيرًا. ولا يقتصر الأمر على جمال الخطّ.
+What can writing difficulties look like?|כיצד עשויים להתבטא קשיי כתיבה?|كيف يمكن أن تبدو صعوبات الكتابة؟
+Letter formation|עיצוב אותיות|تشكيل الحروف
+Letters may be difficult to form or vary in size and shape.|ייתכן קושי בעיצוב אותיות או חוסר אחידות בגודלן ובצורתן.|قد يصعب تشكيل الحروف أو تختلف أحجامها وأشكالها.
+Spacing & alignment|ריווח ויישור|المسافات والمحاذاة
+Word spacing and alignment to the baseline are visual patterns we study. The baseline is the reference line along which writing sits.|הריווח בין מילים והיישור לקו הבסיס הם דפוסים חזותיים שאנו חוקרות. קו הבסיס הוא קו הייחוס שעליו ניצבת הכתיבה.|المسافات بين الكلمات والمحاذاة مع خطّ الأساس من الأنماط البصرية التي ندرسها. وخطّ الأساس هو الخطّ المرجعي الذي تستقرّ عليه الكتابة.
+Writing effort|מאמץ בכתיבה|جهد الكتابة
+Writing can be slow or tiring. A still image cannot measure speed, discomfort, or effort.|הכתיבה עשויה להיות איטית או מעייפת. תמונה בודדת אינה מודדת מהירות, אי־נוחות או מאמץ.|قد تكون الكتابة بطيئة أو متعبة. ولا تستطيع الصورة الثابتة قياس السرعة أو الانزعاج أو الجهد.
+Written expression|הבעה בכתב|التعبير الكتابي
+Organizing and recording thoughts may be difficult. This extends beyond what our image model examines.|ייתכן קושי בארגון מחשבות ובהעלאתן על הכתב. היבט זה חורג ממה שמודל התמונות שלנו בוחן.|قد يصعب تنظيم الأفكار وتدوينها. وهذا يتجاوز ما يفحصه نموذج الصور لدينا.
+Educational background:|רקע לימודי:|خلفية معرفية:
+NICHD: learning disabilities|NICHD: לקויות למידה|NICHD: صعوبات التعلّم
+. Handwriting varies with age, language, and experience. These characteristics alone do not establish dysgraphia.|. כתב היד משתנה בהתאם לגיל, לשפה ולניסיון. מאפיינים אלו לבדם אינם מעידים על דיסגרפיה.|. يختلف الخطّ بحسب العمر واللغة والخبرة. ولا تثبت هذه الخصائص وحدها وجود عسر الكتابة.
+02 / MACHINE LEARNING|02 / למידת מכונה|02 / تعلّم الآلة
+From a sample to a research insight.|מדוגמה לתובנה מחקרית.|من عيّنة إلى فهم بحثي.
+Machine learning finds statistical patterns in labeled examples. Our research asks whether visual patterns can help distinguish handwriting associated with dysgraphia across ages and languages.|למידת מכונה מזהה דפוסים סטטיסטיים בדוגמאות מתויגות. המחקר שלנו בוחן אם דפוסים חזותיים יכולים לסייע בהבחנה בכתב יד הקשור לדיסגרפיה בגילים ובשפות שונות.|يبحث تعلّم الآلة عن أنماط إحصائية في أمثلة موسومة. ويسأل بحثنا إن كانت الأنماط البصرية تساعد في تمييز الخطّ المرتبط بعسر الكتابة عبر أعمار ولغات مختلفة.
+Collect|איסוף|جمع
+Gather labeled handwriting with consent, considering age and language.|איסוף דוגמאות כתב יד מתויגות בהסכמה, תוך התחשבות בגיל ובשפה.|جمع عيّنات خطّ موسومة بموافقة المشاركين، مع مراعاة العمر واللغة.
+Learn|למידה|تعلّم
+Train models on examples. Our evaluation plan separates writers across training, validation, and test sets.|אימון מודלים על דוגמאות. בתוכנית ההערכה שלנו הכותבים מופרדים בין קבוצות האימון, האימות והבדיקה.|تدريب النماذج على أمثلة. تفصل خطّة التقييم لدينا بين الكتّاب في مجموعات التدريب والتحقّق والاختبار.
+Evaluate|הערכה|تقييم
+Test on unseen writers, measuring missed positive samples and false alarms.|בדיקה על כותבים חדשים ומדידת החמצת דוגמאות חיוביות והתרעות שגויות.|الاختبار على كتّاب جدد وقياس الحالات الإيجابية الفائتة والإنذارات الخاطئة.
+Explore|חקירה|استكشاف
+Display a model score, handwriting measurements, and a heatmap for research interpretation.|הצגת ציון מודל, מדדי כתב יד ומפת חום לפרשנות מחקרית.|عرض درجة النموذج ومقاييس الخطّ وخريطة حرارية للتفسير البحثي.
+A research score is not a diagnosis.|ציון מחקרי אינו אבחון.|الدرجة البحثية ليست تشخيصًا.
+The current prototype analyzes Hebrew. Arabic data collection and model adaptation are planned. Scores require validation on representative samples; a low score cannot rule out dysgraphia. Heatmaps show regions influencing the model output, not a clinical explanation.|אב־הטיפוס הנוכחי מנתח עברית. מתוכננים איסוף נתונים בערבית והתאמת המודל. יש לאמת את הציונים על דוגמאות מייצגות; ציון נמוך אינו שולל דיסגרפיה. מפות חום מציגות אזורים המשפיעים על פלט המודל, ולא הסבר קליני.|يحلّل النموذج الأولي الحالي العبرية. نخطّط لجمع بيانات عربية وتكييف النموذج. تتطلّب الدرجات التحقّق على عيّنات ممثّلة؛ ولا تستبعد الدرجة المنخفضة عسر الكتابة. تعرض الخرائط الحرارية مناطق تؤثّر في مخرجات النموذج، وليست تفسيرًا سريريًا.
+03 / OUR ACADEMIC PROJECT|03 / הפרויקט האקדמי שלנו|03 / مشروعنا الأكاديمي
+What are we researching?|מה אנחנו חוקרות?|ماذا نبحث؟
+We study visual handwriting patterns associated with dysgraphia in Hebrew and Arabic, using image analysis and deep learning. We examine features such as word spacing, alignment to the baseline, and variation in letter size.|אנו חוקרות דפוסים חזותיים בכתב יד הקשורים לדיסגרפיה בעברית ובערבית, באמצעות ניתוח תמונות ולמידה עמוקה. אנו בוחנות ריווח בין מילים, יישור לקו הבסיס ושינויים בגודל האותיות.|ندرس أنماطًا بصرية في الخطّ مرتبطة بعسر الكتابة بالعبرية والعربية، باستخدام تحليل الصور والتعلّم العميق. نفحص المسافات بين الكلمات والمحاذاة مع خطّ الأساس وتغيّر أحجام الحروف.
+Age groups|קבוצות גיל|الفئات العمرية
+School pupils in grades 2-6 and 8-10, and college students. Samples are considered in the context of the writer's age and educational stage.|תלמידי כיתות ב׳–ו׳ וח׳–י׳ וסטודנטים. הדוגמאות נבחנות בהקשר של גיל הכותב ושלב הלימודים שלו.|طلّاب الصفوف الثاني–السادس والثامن–العاشر وطلّاب الكلّيات. تُدرس العيّنات في سياق عمر الكاتب ومرحلته التعليمية.
+Languages|שפות|اللغات
+Hebrew and Arabic, both written from right to left. The current model analyzes Hebrew; Arabic data collection and model adaptation are planned.|עברית וערבית, הנכתבות מימין לשמאל. המודל הנוכחי מנתח עברית; מתוכננים איסוף נתונים בערבית והתאמת המודל.|العبرية والعربية، وكلتاهما تُكتبان من اليمين إلى اليسار. يحلّل النموذج الحالي العبرية؛ ونخطّط لجمع بيانات عربية وتكييف النموذج.
+How we collect handwriting|כיצד אנו אוספות כתב יד|كيف نجمع عيّنات الخطّ
+Participants copy two passages in one language: a shared passage and a passage adapted to their age group. Writing is collected on blank white paper without names or identifying details.|המשתתפים מעתיקים שתי פסקאות בשפה אחת: פסקה משותפת ופסקה המותאמת לקבוצת הגיל. הכתיבה נאספת על דף לבן חלק ללא שמות או פרטים מזהים.|ينسخ المشاركون فقرتين بلغة واحدة: فقرة مشتركة وفقرة ملائمة للفئة العمرية. تُجمع الكتابة على ورق أبيض غير مسطّر دون أسماء أو تفاصيل تعريفية.
+This is a research project, not a clinical diagnosis. Participation does not provide a personal diagnosis or clinical assessment.|זהו פרויקט מחקרי ולא אבחון קליני. ההשתתפות אינה מספקת אבחון אישי או הערכה קלינית.|هذا مشروع بحثي وليس تشخيصًا سريريًا. لا توفّر المشاركة تشخيصًا شخصيًا أو تقييمًا سريريًا.
+THE STUDENT TEAM|צוות הסטודנטיות|فريق الطالبات
+The student team|צוות הסטודנטיות|فريق الطالبات
+Rania Alafenish|ראניה אלפניש|رانيا الافينش
+Doaa Alrabaia|דועא אלרבאיעה|دعاء الربايعة
+Software Engineering student|סטודנטית להנדסת תוכנה|طالبة هندسة برمجيات
+SCE · Beer-Sheva|SCE · באר שבע|SCE · بئر السبع
+ACADEMIC SUPERVISION|הנחיה אקדמית|الإشراف الأكاديمي
+Academic supervision|הנחיה אקדמית|الإشراف الأكاديمي
+Dr. Irina Rabaev|ד״ר אירינה רבאייב|د. إيرينا راباييف
+Dr. Elena Even-Simkin|ד״ר אלנה אבן־סימקין|د. إيلينا إيفن سيمكين
+Rania's illustrated profile|תמונת הפרופיל המאוירת של ראניה|صورة رانيا الرمزية المرسومة
+Choose a JPG or PNG image under 10 MB.|בחרו תמונת JPG או PNG בגודל עד 10 MB.|اختر صورة JPG أو PNG بحجم أقلّ من 10 MB.
+Arabic analysis is not available yet. Please select a Hebrew sample for the current model.|ניתוח בערבית עדיין אינו זמין. בחרו דוגמה בעברית עבור המודל הנוכחי.|التحليل بالعربية غير متاح بعد. اختر عيّنة عبرية للنموذج الحالي.
+Django is unavailable. Start the analysis server on your PC, then try again.|שרת Django אינו זמין. הפעילו את שרת הניתוח במחשב ונסו שוב.|خادم Django غير متاح. شغّل خادم التحليل على الحاسوب ثم حاول مجدّدًا.
+The server could not read this image. Choose a JPG or PNG under 10 MB.|השרת לא הצליח לקרוא את התמונה. בחרו JPG או PNG עד 10 MB.|تعذّرت قراءة الصورة. اختر JPG أو PNG بحجم أقلّ من 10 MB.
+The analysis failed on the server. Check the Django terminal for details.|הניתוח נכשל בשרת. בדקו את מסוף Django לפרטים.|فشل التحليل على الخادم. راجع نافذة Django للتفاصيل.
+The server returned an incomplete result. Please try again.|השרת החזיר תוצאה חלקית. נסו שוב.|أعاد الخادم نتيجة غير مكتملة. حاول مجدّدًا.
+The analysis timed out. Please try again.|תם הזמן המוקצב לניתוח. נסו שוב.|انتهت مهلة التحليل. حاول مجدّدًا.
+Cannot reach the analysis server. Keep both DyScreen server windows open and try again.|לא ניתן להתחבר לשרת הניתוח. השאירו את שני חלונות השרת של DyScreen פתוחים ונסו שוב.|تعذّر الاتصال بخادم التحليل. أبقِ نافذتي خادم DyScreen مفتوحتين وحاول مجدّدًا.
+Draw handwriting sample|כתיבת דוגמת כתב יד|كتابة عيّنة خطّ
+Undo|ביטול הפעולה האחרונה|تراجع
+Clear|ניקוי|مسح
+Use sample|שימוש בדוגמה|استخدام العيّنة
+Write your own text with Apple Pencil or a tablet pen, then tap Use sample. You can also use the optional sample below.|כתבו טקסט משלכם בעזרת Apple Pencil או עט לטאבלט ולחצו על שימוש בדוגמה. אפשר גם להיעזר בטקסט האופציונלי למטה.|اكتب نصّك باستخدام Apple Pencil أو قلم لوحي ثم اضغط استخدام العيّنة. يمكنك أيضًا الاستعانة بالنصّ الاختياري أدناه.
+Optional text to copy.|טקסט אופציונלי להעתקה.|نصّ اختياري للنسخ.
+Optional: use your own writing or try this text.|לבחירתכם: השתמשו בכתב יד משלכם או נסו את הטקסט הזה.|اختياري: استخدم كتابتك الخاصة أو جرّب هذا النصّ.
+Write with a finger|כתיבה באצבע|الكتابة بالإصبع
+Keep off when using Apple Pencil to ignore palm touches.|השאירו כבוי בשימוש ב־Apple Pencil כדי להתעלם ממגע כף היד.|اتركه معطّلًا عند استخدام Apple Pencil لتجاهل لمس راحة اليد.
+Use a tablet pen to write on the canvas.|השתמשו בעט לטאבלט כדי לכתוב על המשטח.|استخدم قلمًا لوحيًا للكتابة على اللوحة.
+Write on iPad / tablet|כתיבה ב־iPad / טאבלט|الكتابة على iPad / جهاز لوحي
+Upload handwriting photo|העלאת צילום כתב יד|رفع صورة خطّ
+Arabic writing and preview are available. Model analysis will be added after training.|כתיבה ותצוגה מקדימה בערבית זמינות. ניתוח המודל יתווסף לאחר האימון.|الكتابة والمعاينة بالعربية متاحتان. سيُضاف تحليل النموذج بعد التدريب.
+Could not open the photo. Try again.|לא ניתן לפתוח את התמונה. נסו שוב.|تعذّر فتح الصورة. حاول مجدّدًا.
+Could not preview this photo.|לא ניתן להציג את התמונה.|تعذّرت معاينة هذه الصورة.
+Remove sample|הסרת הדוגמה|إزالة العيّنة
+Research use only. The output does not replace professional evaluation.|לשימוש מחקרי בלבד. הפלט אינו מחליף הערכה מקצועית.|للاستخدام البحثي فقط. لا تحلّ المخرجات محلّ التقييم المهني.
+For research use only|לשימוש מחקרי בלבד|للاستخدام البحثي فقط
+This is a model score, not a clinical probability or diagnosis. A low score cannot rule out dysgraphia.|זהו ציון מודל ולא הסתברות קלינית או אבחון. ציון נמוך אינו שולל דיסגרפיה.|هذه درجة نموذج وليست احتمالًا سريريًا أو تشخيصًا. الدرجة المنخفضة لا تستبعد عسر الكتابة.
+Could not analyze this sample. Check the server and try again.|לא ניתן לנתח את הדוגמה. בדקו את השרת ונסו שוב.|تعذّر تحليل العيّنة. تحقّق من الخادم وحاول مجدّدًا.
+Try again|ניסיון נוסף|حاول مجدّدًا
+Warmer colors show regions that contributed more strongly to the model score.|צבעים חמים מסמנים אזורים שתרמו יותר לציון המודל.|تشير الألوان الدافئة إلى مناطق ساهمت أكثر في درجة النموذج.
+The Django server is unavailable. Start the backend and try again.|שרת Django אינו זמין. הפעילו את השרת ונסו שוב.|خادم Django غير متاح. شغّل الخادم وحاول مجدّدًا.
+Choose a readable JPG or PNG under 10 MB and 20 million pixels.|בחרו JPG או PNG קריא עד 10 MB ו־20 מיליון פיקסלים.|اختر JPG أو PNG واضحًا بحجم أقلّ من 10 MB و20 مليون بكسل.
+Analysis failed on the server. Check the Django terminal for details.|הניתוח נכשל בשרת. בדקו את מסוף Django לפרטים.|فشل التحليل على الخادم. راجع نافذة Django للتفاصيل.
+Analysis timed out. Wait a moment and try again.|תם הזמן המוקצב לניתוח. המתינו רגע ונסו שוב.|انتهت مهلة التحليل. انتظر قليلًا وحاول مجدّدًا.
+Cannot connect to Django. Check the backend address and keep the server running.|לא ניתן להתחבר ל־Django. בדקו את כתובת השרת והשאירו אותו פעיל.|تعذّر الاتصال بـDjango. تحقّق من عنوان الخادم وأبقِه قيد التشغيل.
+The server returned an unreadable result. Check the Django terminal.|השרת החזיר תוצאה שלא ניתן לקרוא. בדקו את מסוף Django.|أعاد الخادم نتيجة غير مقروءة. راجع نافذة Django.
+THE RESEARCH|המחקר|البحث
+Understanding writing.|להבין את הכתיבה.|فهم الكتابة.
+Exploring possibilities.|לחקור אפשרויות.|استكشاف الإمكانات.
+A study of visual handwriting patterns associated with dysgraphia in Hebrew and Arabic.|מחקר בדפוסי כתב יד חזותיים הקשורים לדיסגרפיה בעברית ובערבית.|دراسة أنماط الخطّ البصرية المرتبطة بعسر الكتابة بالعبرية والعربية.
+Our research direction|כיוון המחקר שלנו|اتّجاه بحثنا
+We investigate whether deep learning can identify useful visual patterns in handwriting across two right-to-left languages. Planned data collection includes school pupils and college students.|אנו בוחנות אם למידה עמוקה יכולה לזהות דפוסים חזותיים שימושיים בכתב יד בשתי שפות הנכתבות מימין לשמאל. איסוף הנתונים המתוכנן כולל תלמידים וסטודנטים.|نبحث ما إذا كان التعلّم العميق يستطيع تحديد أنماط بصرية مفيدة في الخطّ بلغتين تُكتبان من اليمين إلى اليسار. يشمل جمع البيانات المخطّط له طلّاب المدارس والكلّيات.
+The collection methodology uses two passages per language: a shared passage and an age-adapted passage. The current demonstration uses a single Hebrew reference paragraph.|שיטת האיסוף משתמשת בשתי פסקאות בכל שפה: פסקה משותפת ופסקה מותאמת לגיל. ההדגמה הנוכחית מציעה פסקת עזר אחת בעברית.|تستخدم منهجية الجمع فقرتين لكلّ لغة: فقرة مشتركة وأخرى ملائمة للعمر. يقدّم العرض الحالي فقرة مرجعية واحدة بالعبرية.
+CURRENT STAGE|השלב הנוכחי|المرحلة الحالية
+Hebrew prototype|אב־טיפוס בעברית|نموذج أولي بالعبرية
+The application integrates an existing trained Hebrew handwriting model. It returns a model score, visual annotations, a Grad-CAM heatmap, and handwriting measurements.|היישום משלב מודל קיים שאומן על כתב יד בעברית. הוא מחזיר ציון מודל, סימונים חזותיים, מפת חום Grad-CAM ומדדי כתב יד.|يدمج التطبيق نموذجًا جاهزًا مدرّبًا على الخطّ العبري. ويعيد درجة النموذج وعلامات بصرية وخريطة Grad-CAM حرارية ومقاييس للخطّ.
+WHAT COMES NEXT|השלב הבא|ما الخطوة التالية
+Building an Arabic research dataset.|בניית מאגר מחקרי בערבית.|بناء مجموعة بيانات بحثية بالعربية.
+After collecting and reviewing labeled Arabic handwriting, we plan to evaluate the existing model, fine-tune it, and compare performance. Training, validation, and test sets will be separated by writer. We will also examine how adaptation affects Hebrew performance.|לאחר איסוף ובדיקת דוגמאות מתויגות בערבית, נבצע הערכה של המודל הקיים, כוונון עדין והשוואת ביצועים. הכותבים יופרדו בין קבוצות האימון, האימות והבדיקה. נבחן גם כיצד ההתאמה משפיעה על הביצועים בעברית.|بعد جمع عيّنات عربية موسومة ومراجعتها، نخطّط لتقييم النموذج الحالي وضبطه ومقارنة أدائه. سيُفصل الكتّاب بين مجموعات التدريب والتحقّق والاختبار. وسنفحص أيضًا تأثير التكييف على الأداء بالعبرية.
+How to interpret the prototype|כיצד לפרש את אב־הטיפוס|كيف نفسّر النموذج الأولي
+The displayed percentage is the model's score for a particular image. Its accuracy on new samples requires evaluation. A low score can occur for a positive sample, and visual annotations may contain detection errors.|האחוז המוצג הוא ציון המודל לתמונה מסוימת. דיוקו בדוגמאות חדשות דורש הערכה. גם דוגמה חיובית עשויה לקבל ציון נמוך, ובסימונים החזותיים ייתכנו שגיאות זיהוי.|النسبة المعروضة هي درجة النموذج لصورة معيّنة. وتتطلّب دقّته على عيّنات جديدة تقييمًا. قد تحصل عيّنة إيجابية على درجة منخفضة، وقد تتضمّن العلامات البصرية أخطاء كشف.
+Grad-CAM highlights regions that contribute to the model output. It does not establish why a person has a writing difficulty. This prototype supports research exploration and should be interpreted within that scope.|Grad-CAM מדגישה אזורים שתורמים לפלט המודל. היא אינה מסבירה מדוע לאדם יש קושי בכתיבה. אב־טיפוס זה תומך בחקירה מחקרית ויש לפרשו במסגרת זו.|تبرز Grad-CAM مناطق تساهم في مخرجات النموذج. ولا تحدّد سبب صعوبة الكتابة لدى الشخص. يدعم هذا النموذج الأولي الاستكشاف البحثي ويجب تفسيره ضمن هذا النطاق.
+Uploaded images are processed in temporary files. Please use samples without names or identifying details. Selecting a photo only previews it; choosing Analyze sample sends it to the configured research server.|התמונות מעובדות בקבצים זמניים. השתמשו בדוגמאות ללא שמות או פרטים מזהים. בחירת תמונה מציגה תצוגה מקדימה בלבד; לחיצה על ניתוח הדוגמה שולחת אותה לשרת המחקר.|تُعالَج الصور في ملفات مؤقّتة. استخدم عيّنات دون أسماء أو تفاصيل تعريفية. اختيار صورة يعرض معاينتها فقط؛ والضغط على تحليل العيّنة يرسلها إلى خادم البحث.
+Explore the prototype|נסו את אב־הטיפוס|استكشف النموذج الأولي
+SCE - Beer-Sheva|SCE - באר שבע|SCE - بئر السبع
+01 / Understanding dysgraphia|01 / להבין דיסגרפיה|01 / فهم عسر الكتابة
+03 / Our academic project|03 / הפרויקט האקדמי שלנו|03 / مشروعنا الأكاديمي
+We study visual handwriting patterns associated with dysgraphia in Hebrew and Arabic, using image analysis and deep learning. We examine word spacing, alignment to the baseline, and variation in letter size.|אנו חוקרות דפוסים חזותיים בכתב יד הקשורים לדיסגרפיה בעברית ובערבית, באמצעות ניתוח תמונות ולמידה עמוקה. אנו בוחנות ריווח בין מילים, יישור לקו הבסיס ושינויים בגודל האותיות.|ندرس أنماطًا بصرية في الخطّ مرتبطة بعسر الكتابة بالعبرية والعربية، باستخدام تحليل الصور والتعلّم العميق. نفحص المسافات بين الكلمات والمحاذاة مع خطّ الأساس وتغيّر أحجام الحروف.
+Educational background: NICHD, learning disabilities. Handwriting varies with age, language, and experience. These characteristics alone do not establish dysgraphia.|רקע לימודי: NICHD, לקויות למידה. כתב היד משתנה בהתאם לגיל, לשפה ולניסיון. מאפיינים אלו לבדם אינם מעידים על דיסגרפיה.|خلفية معرفية: NICHD، صعوبات التعلّم. يختلف الخطّ بحسب العمر واللغة والخبرة. ولا تثبت هذه الخصائص وحدها وجود عسر الكتابة.
+A final-year research project in the Department of Software Engineering at SCE - Sami Shamoon College of Engineering, Beer-Sheva campus.|פרויקט גמר מחקרי במחלקה להנדסת תוכנה במכללה האקדמית להנדסה ע״ש סמי שמעון, קמפוס באר שבע.|مشروع تخرّج بحثي في قسم هندسة البرمجيات في كلية سامي شمعون للهندسة، حرم بئر السبع.
+
+Get Started|בואו נתחיל|ابدأ الآن
+DyScreen introduction video|סרטון מבוא ל־DyScreen|فيديو تعريفي بـ DyScreen
+Play video|הפעלת הסרטון|تشغيل الفيديو
+Pause video|השהיית הסרטון|إيقاف الفيديو مؤقتًا
+Video unavailable|הסרטון אינו זמין|الفيديو غير متاح
+
+Warmer colors show writing regions that raised the model score in a masking test.|צבעים חמים מסמנים אזורי כתב שהעלו את ציון המודל בבדיקת הסתרה.|تشير الألوان الدافئة إلى مناطق من الكتابة رفعت درجة النموذج في اختبار الإخفاء.

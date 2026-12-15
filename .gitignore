@@ -1,0 +1,24 @@
+.dart_tool/
+.flutter-plugins-dependencies
+.idea/
+/.local-sdk/
+build/
+*.iml
+/.venv/
+__pycache__/
+/react-web/node_modules/
+/react-web/dist/
+/react-web/.npm-cache/
+
+# Local configuration and private inputs
+.env
+.env.*
+local.properties
+*.keras
+!/backend/model/cnn_bilstm_B_hebrew_only.keras
+*.sqlite3
+*.pem
+*.key
+*.jks
+*.p12
+*.keystore
