@@ -96,6 +96,21 @@ class AnalysisApiTests(SimpleTestCase):
         self.assertFalse(seen["path"].exists())
 
     def test_real_hebrew_checkpoint_returns_score_metrics_and_both_images(self):
+        import numpy as np
+
+        from backend.model.bilstm_loader import load_gradcam_models, load_model
+        from backend.model.preprocessing import preprocess_steps, to_model_input
+
+        with Image.open(BytesIO(sample_image())) as image:
+            steps = preprocess_steps(np.asarray(image.convert("L")))
+        batch = to_model_input(steps["final_u8"])[None, ...]
+        encoder, explanation_head = load_gradcam_models()
+        spatial = encoder(batch, training=False)
+        self.assertEqual(tuple(spatial.shape[1:3]), (14, 14))
+        direct_score, _ = load_model()(batch, training=False)
+        explanation_score, _ = explanation_head(spatial, training=False)
+        self.assertAlmostEqual(float(direct_score[0, 0]), float(explanation_score[0, 0]), places=5)
+
         response = self.client.post(self.path, {"language": "he", "photo": self.upload()})
         self.assertEqual(response.status_code, 200, response.content[:200])
         data = response.json()

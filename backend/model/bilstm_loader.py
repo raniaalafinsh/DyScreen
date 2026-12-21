@@ -15,3 +15,21 @@ def load_model():
     )
     logits = model.get_layer("dysgraphia_score").input
     return keras.Model(model.inputs, [model.output, logits])
+
+
+@lru_cache(maxsize=1)
+def load_gradcam_models():
+    """Explain the classifier from the encoder's 14-by-14 feature tensor."""
+    from tensorflow import keras
+
+    model = load_model()
+    backbone = model.get_layer("spatial_encoder")
+    finer_features = backbone.get_layer("block_12_add").output
+    encoder = keras.Model(backbone.input, finer_features)
+    encoder_tail = keras.Model(finer_features, backbone.output)
+    # Keras exposes the width reduction in operations, rather than in layers.
+    spatial = next(operation.input for operation in model.operations if operation.name == "mean")
+    classifier = keras.Model(spatial, model.outputs)
+    features = keras.Input(shape=tuple(finer_features.shape[1:]))
+    head = keras.Model(features, classifier(encoder_tail(features, training=False), training=False))
+    return encoder, head

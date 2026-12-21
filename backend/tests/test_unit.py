@@ -1,8 +1,12 @@
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import numpy as np
 
-from backend.model.features import calculate_word_spaces, merge_close_lines
+from backend.model.features import (
+    calculate_word_spaces, detect_word_boxes, get_horizontal_projection, handwriting_mask, merge_close_lines,
+)
 from backend.model.preprocessing import (
     PreprocConfig, ink_bbox, padded_bounds, preprocess_steps, to_model_input,
 )
@@ -34,6 +38,32 @@ class PreprocessingTests(unittest.TestCase):
 
 
 class FeatureTests(unittest.TestCase):
+    def test_page_frame_and_ruled_lines_are_excluded_from_word_boxes(self):
+        import cv2
+
+        gray = np.full((320, 480), 255, np.uint8)
+        cv2.polylines(gray, [np.array([(18, 24), (461, 12), (463, 299), (20, 308)])], True, 0, 2)
+        cv2.line(gray, (22, 105), (459, 105), 0, 1)
+        for x in (120, 230, 340):
+            gray[66:85, x:x + 24] = 0
+        self.assertEqual(detect_word_boxes(gray, handwriting_mask(gray)), [
+            (120, 66, 24, 19), (230, 66, 24, 19), (340, 66, 24, 19),
+        ])
+        gray[66:85, 230:254] = 255
+        gray[66:85, 155:179] = 0
+        gray[270:289, 205:229] = 0
+        with TemporaryDirectory() as temp:
+            feature_map = str(Path(temp, "features.png"))
+            _, baselines, _, _, _, large_gaps, words, _ = get_horizontal_projection(
+                "", str(Path(temp, "annotated.png")), gray=gray, feature_map_path=feature_map,
+            )
+            rendered = cv2.imread(feature_map)
+        self.assertEqual(baselines, [84])
+        self.assertEqual(words, 3)
+        self.assertEqual(large_gaps, 1)
+        self.assertGreater(int(rendered[75, 250, 2]), int(rendered[75, 250, 0]))
+        self.assertEqual(len(set(rendered[280, 215])), 1)
+
     def test_word_gaps_do_not_cross_lines_or_count_overlap(self):
         boxes = [(40, 10, 20, 10), (0, 10, 30, 10),
                  (0, 80, 20, 10), (15, 80, 20, 10)]
@@ -61,3 +91,9 @@ class ExplanationTests(unittest.TestCase):
         self.assertEqual(heatmap[0, 0], 1)
         self.assertEqual(np.count_nonzero(heatmap), 1)
         self.assertEqual(heatmap[6, 6], 0)
+
+        handwriting = np.zeros((7, 7), dtype=bool)
+        handwriting[6, 6] = True
+        unchanged_score, cleaned = score_and_heatmap(batch, toy_model, handwriting)
+        self.assertEqual(unchanged_score, score)
+        self.assertEqual(np.count_nonzero(cleaned), 0)

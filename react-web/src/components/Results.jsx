@@ -113,14 +113,9 @@ export default function Results({ result, onNew }) {
           <>
             <p className="muted">
               {t(
-                " Warmer colors show writing regions that raised the model score in a masking test. ",
+                " Red shows the strongest positive contribution to the model score in this image. ",
               )}
             </p>
-            <div className="heat-scale" />
-            <div className="section-head muted">
-              <span>{t("Lower contribution")}</span>
-              <span>{t("Higher contribution")}</span>
-            </div>
           </>
         ) : (
           <p className="muted">

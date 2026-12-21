@@ -219,7 +219,7 @@ export function AboutPage() {
           <strong>{t("A research score is not a diagnosis.")}</strong>
           <p>
             {t(
-              "The current prototype analyzes Hebrew. Arabic data collection and model adaptation are planned. Scores require validation on representative samples; a low score cannot rule out dysgraphia. Heatmaps show regions influencing the model output, not a clinical explanation.",
+              "The current prototype analyzes Hebrew. Arabic data collection and model adaptation are planned. Scores require validation on representative samples; a low score cannot rule out dysgraphia. Red shows the strongest positive contribution to the model score in this image.",
             )}
           </p>
         </aside>

@@ -1,24 +1,4 @@
 {
-  "Get Started": {
-    "he": "בואו נתחיל",
-    "ar": "ابدأ الآن"
-  },
-  "DyScreen introduction video": {
-    "he": "סרטון מבוא ל־DyScreen",
-    "ar": "فيديو تعريفي بـ DyScreen"
-  },
-  "Play video": {
-    "he": "הפעלת הסרטון",
-    "ar": "تشغيل الفيديو"
-  },
-  "Pause video": {
-    "he": "השהיית הסרטון",
-    "ar": "إيقاف الفيديو مؤقتًا"
-  },
-  "Video unavailable": {
-    "he": "הסרטון אינו זמין",
-    "ar": "الفيديو غير متاح"
-  },
   "Home": {
     "he": "בית",
     "ar": "الرئيسية"
@@ -228,8 +208,8 @@
     "ar": "عيّنة مع علامات"
   },
   "Grad-CAM heatmap": {
-    "he": "מפת חום Grad-CAM",
-    "ar": "خريطة Grad-CAM الحرارية"
+    "he": "מפת מאפייני כתב יד",
+    "ar": "خريطة سمات الخط الحرارية"
   },
   "Detected words and baselines": {
     "he": "מילים וקווי בסיס שזוהו",
@@ -415,9 +395,9 @@
     "he": "ציון מחקרי אינו אבחון.",
     "ar": "الدرجة البحثية ليست تشخيصًا."
   },
-  "The current prototype analyzes Hebrew. Arabic data collection and model adaptation are planned. Scores require validation on representative samples; a low score cannot rule out dysgraphia. Heatmaps show regions influencing the model output, not a clinical explanation.": {
-    "he": "אב־הטיפוס הנוכחי מנתח עברית. מתוכננים איסוף נתונים בערבית והתאמת המודל. יש לאמת את הציונים על דוגמאות מייצגות; ציון נמוך אינו שולל דיסגרפיה. מפות חום מציגות אזורים המשפיעים על פלט המודל, ולא הסבר קליני.",
-    "ar": "يحلّل النموذج الأولي الحالي العبرية. نخطّط لجمع بيانات عربية وتكييف النموذج. تتطلّب الدرجات التحقّق على عيّنات ممثّلة؛ ولا تستبعد الدرجة المنخفضة عسر الكتابة. تعرض الخرائط الحرارية مناطق تؤثّر في مخرجات النموذج، وليست تفسيرًا سريريًا."
+  "The current prototype analyzes Hebrew. Arabic data collection and model adaptation are planned. Scores require validation on representative samples; a low score cannot rule out dysgraphia. Red shows the strongest positive contribution to the model score in this image.": {
+    "he": "הגרסה הנוכחית מנתחת עברית. איסוף נתונים בערבית והתאמת המודל מתוכננים. הציונים דורשים אימות במדגם מייצג, וציון נמוך אינו שולל דיסגרפיה. אדום מציין את התרומה החיובית החזקה ביותר לציון המודל בתמונה זו.",
+    "ar": "يحلل النموذج الحالي الكتابة بالعبرية. يجري التخطيط لجمع بيانات عربية وتكييف النموذج. تتطلب الدرجات التحقق على عينات ممثلة، والدرجة المنخفضة لا تستبعد عسر الكتابة. يشير الأحمر إلى أقوى مساهمة إيجابية في درجة النموذج في هذه الصورة."
   },
   "03 / OUR ACADEMIC PROJECT": {
     "he": "03 / הפרויקט האקדמי שלנו",
@@ -684,8 +664,8 @@
     "ar": "نموذج أولي بالعبرية"
   },
   "The application integrates an existing trained Hebrew handwriting model. It returns a model score, visual annotations, a Grad-CAM heatmap, and handwriting measurements.": {
-    "he": "היישום משלב מודל קיים שאומן על כתב יד בעברית. הוא מחזיר ציון מודל, סימונים חזותיים, מפת חום Grad-CAM ומדדי כתב יד.",
-    "ar": "يدمج التطبيق نموذجًا جاهزًا مدرّبًا على الخطّ العبري. ويعيد درجة النموذج وعلامات بصرية وخريطة Grad-CAM حرارية ومقاييس للخطّ."
+    "he": "היישום משלב מודל קיים שאומן על כתב יד בעברית. הוא מחזיר ציון מודל, סימונים חזותיים, מפת מאפייני כתב יד ומדדי כתב יד.",
+    "ar": "يدمج التطبيق نموذجًا جاهزًا مدرّبًا على الخطّ العبري. ويعيد درجة النموذج وعلامات بصرية وخريطة سمات الخط حرارية ومقاييس للخطّ."
   },
   "WHAT COMES NEXT": {
     "he": "השלב הבא",
@@ -743,8 +723,28 @@
     "he": "פרויקט גמר מחקרי במחלקה להנדסת תוכנה במכללה האקדמית להנדסה ע״ש סמי שמעון, קמפוס באר שבע.",
     "ar": "مشروع تخرّج بحثي في قسم هندسة البرمجيات في كلية سامي شمعون للهندسة، حرم بئر السبع."
   },
-  "Warmer colors show writing regions that raised the model score in a masking test.": {
-    "he": "צבעים חמים מסמנים אזורי כתב שהעלו את ציון המודל בבדיקת הסתרה.",
-    "ar": "تشير الألوان الدافئة إلى مناطق من الكتابة رفعت درجة النموذج في اختبار الإخفاء."
+  "Get Started": {
+    "he": "בואו נתחיל",
+    "ar": "ابدأ الآن"
+  },
+  "DyScreen introduction video": {
+    "he": "סרטון מבוא ל־DyScreen",
+    "ar": "فيديو تعريفي بـ DyScreen"
+  },
+  "Play video": {
+    "he": "הפעלת הסרטון",
+    "ar": "تشغيل الفيديو"
+  },
+  "Pause video": {
+    "he": "השהיית הסרטון",
+    "ar": "إيقاف الفيديو مؤقتًا"
+  },
+  "Video unavailable": {
+    "he": "הסרטון אינו זמין",
+    "ar": "الفيديو غير متاح"
+  },
+  "Red shows the strongest positive contribution to the model score in this image.": {
+    "he": "אדום מציין את התרומה החיובית החזקה ביותר לציון המודל בתמונה זו.",
+    "ar": "يشير الأحمر إلى أقوى مساهمة إيجابية في درجة النموذج في هذه الصورة."
   }
 }

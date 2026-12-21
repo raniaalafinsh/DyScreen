@@ -202,28 +202,7 @@ class _AnalysisScreenState extends State<AnalysisScreen> {
             if (_showHeatmap) ...[
               const SizedBox(height: 8),
               const LText(
-                'Warmer colors show writing regions that raised the model score in a masking test.',
-              ),
-              const SizedBox(height: 8),
-              Container(
-                height: 12,
-                decoration: const BoxDecoration(
-                  gradient: LinearGradient(
-                    colors: [
-                      Colors.blue,
-                      Colors.cyan,
-                      Colors.yellow,
-                      Colors.red,
-                    ],
-                  ),
-                ),
-              ),
-              const Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [
-                  LText('Lower contribution'),
-                  LText('Higher contribution'),
-                ],
+                'Red shows the strongest positive contribution to the model score in this image.',
               ),
             ],
             const SizedBox(height: 16),

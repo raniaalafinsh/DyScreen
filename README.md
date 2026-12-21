@@ -95,7 +95,7 @@ The .local-sdk, .venv, node_modules, build, dist, and .dart_tool directories hol
 1. React or Flutter sends a photo to POST /api/analyze/.
 2. Django validates the format, size, and pixel count, normalizes orientation, and saves a temporary PNG.
 3. The analysis service preprocesses the image using the Hebrew training pipeline, including grayscale conversion, CLAHE, inverted Otsu, removal of ruled lines, closing, ink cropping, 224×224 padding and [-1, 1] normalization.
-4. The cached checkpoint produces the model score. Masking regions of ink generates a positive-contribution heatmap, and feature extraction generates the annotated image and six measurements.
+4. The cached checkpoint produces the model score. Feature extraction suppresses page rules and frames, fits baselines to detected word bottoms, and returns six measurements. The annotated image marks detected baseline deviations and unusually wide word gaps. Red shows the strongest positive contribution to the model score in this image.
 5. Django returns JSON. The interface displays the response.
 6. Temporary image files are deleted after the request.
 

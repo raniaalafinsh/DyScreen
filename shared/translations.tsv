@@ -50,7 +50,7 @@ Model output|פלט המודל|مخرجات النموذج
 Metrics analyzed|מדדים שנותחו|المقاييس المحلّلة
 Visual analysis|ניתוח חזותי|التحليل البصري
 Annotated sample|דוגמה מסומנת|عيّنة مع علامات
-Grad-CAM heatmap|מפת חום Grad-CAM|خريطة Grad-CAM الحرارية
+Grad-CAM heatmap|מפת מאפייני כתב יד|خريطة سمات الخط الحرارية
 Detected words and baselines|מילים וקווי בסיס שזוהו|الكلمات وخطوط الأساس المكتشفة
 Warmer colors show regions contributing more strongly to the model score.|צבעים חמים מסמנים אזורים שתורמים יותר לציון המודל.|تشير الألوان الدافئة إلى مناطق تساهم أكثر في درجة النموذج.
 Lower contribution|תרומה נמוכה יותר|مساهمة أقلّ
@@ -97,7 +97,7 @@ Test on unseen writers, measuring missed positive samples and false alarms.|בד
 Explore|חקירה|استكشاف
 Display a model score, handwriting measurements, and a heatmap for research interpretation.|הצגת ציון מודל, מדדי כתב יד ומפת חום לפרשנות מחקרית.|عرض درجة النموذج ومقاييس الخطّ وخريطة حرارية للتفسير البحثي.
 A research score is not a diagnosis.|ציון מחקרי אינו אבחון.|الدرجة البحثية ليست تشخيصًا.
-The current prototype analyzes Hebrew. Arabic data collection and model adaptation are planned. Scores require validation on representative samples; a low score cannot rule out dysgraphia. Heatmaps show regions influencing the model output, not a clinical explanation.|אב־הטיפוס הנוכחי מנתח עברית. מתוכננים איסוף נתונים בערבית והתאמת המודל. יש לאמת את הציונים על דוגמאות מייצגות; ציון נמוך אינו שולל דיסגרפיה. מפות חום מציגות אזורים המשפיעים על פלט המודל, ולא הסבר קליני.|يحلّل النموذج الأولي الحالي العبرية. نخطّط لجمع بيانات عربية وتكييف النموذج. تتطلّب الدرجات التحقّق على عيّنات ممثّلة؛ ولا تستبعد الدرجة المنخفضة عسر الكتابة. تعرض الخرائط الحرارية مناطق تؤثّر في مخرجات النموذج، وليست تفسيرًا سريريًا.
+The current prototype analyzes Hebrew. Arabic data collection and model adaptation are planned. Scores require validation on representative samples; a low score cannot rule out dysgraphia. Red shows the strongest positive contribution to the model score in this image.|הגרסה הנוכחית מנתחת עברית. איסוף נתונים בערבית והתאמת המודל מתוכננים. הציונים דורשים אימות במדגם מייצג, וציון נמוך אינו שולל דיסגרפיה. אדום מציין את התרומה החיובית החזקה ביותר לציון המודל בתמונה זו.|يحلل النموذج الحالي الكتابة بالعبرية. يجري التخطيط لجمع بيانات عربية وتكييف النموذج. تتطلب الدرجات التحقق على عينات ممثلة، والدرجة المنخفضة لا تستبعد عسر الكتابة. يشير الأحمر إلى أقوى مساهمة إيجابية في درجة النموذج في هذه الصورة.
 03 / OUR ACADEMIC PROJECT|03 / הפרויקט האקדמי שלנו|03 / مشروعنا الأكاديمي
 What are we researching?|מה אנחנו חוקרות?|ماذا نبحث؟
 We study visual handwriting patterns associated with dysgraphia in Hebrew and Arabic, using image analysis and deep learning. We examine features such as word spacing, alignment to the baseline, and variation in letter size.|אנו חוקרות דפוסים חזותיים בכתב יד הקשורים לדיסגרפיה בעברית ובערבית, באמצעות ניתוח תמונות ולמידה עמוקה. אנו בוחנות ריווח בין מילים, יישור לקו הבסיס ושינויים בגודל האותיות.|ندرس أنماطًا بصرية في الخطّ مرتبطة بعسر الكتابة بالعبرية والعربية، باستخدام تحليل الصور والتعلّم العميق. نفحص المسافات بين الكلمات والمحاذاة مع خطّ الأساس وتغيّر أحجام الحروف.
@@ -164,7 +164,7 @@ We investigate whether deep learning can identify useful visual patterns in hand
 The collection methodology uses two passages per language: a shared passage and an age-adapted passage. The current demonstration uses a single Hebrew reference paragraph.|שיטת האיסוף משתמשת בשתי פסקאות בכל שפה: פסקה משותפת ופסקה מותאמת לגיל. ההדגמה הנוכחית מציעה פסקת עזר אחת בעברית.|تستخدم منهجية الجمع فقرتين لكلّ لغة: فقرة مشتركة وأخرى ملائمة للعمر. يقدّم العرض الحالي فقرة مرجعية واحدة بالعبرية.
 CURRENT STAGE|השלב הנוכחי|المرحلة الحالية
 Hebrew prototype|אב־טיפוס בעברית|نموذج أولي بالعبرية
-The application integrates an existing trained Hebrew handwriting model. It returns a model score, visual annotations, a Grad-CAM heatmap, and handwriting measurements.|היישום משלב מודל קיים שאומן על כתב יד בעברית. הוא מחזיר ציון מודל, סימונים חזותיים, מפת חום Grad-CAM ומדדי כתב יד.|يدمج التطبيق نموذجًا جاهزًا مدرّبًا على الخطّ العبري. ويعيد درجة النموذج وعلامات بصرية وخريطة Grad-CAM حرارية ومقاييس للخطّ.
+The application integrates an existing trained Hebrew handwriting model. It returns a model score, visual annotations, a Grad-CAM heatmap, and handwriting measurements.|היישום משלב מודל קיים שאומן על כתב יד בעברית. הוא מחזיר ציון מודל, סימונים חזותיים, מפת מאפייני כתב יד ומדדי כתב יד.|يدمج التطبيق نموذجًا جاهزًا مدرّبًا على الخطّ العبري. ويعيد درجة النموذج وعلامات بصرية وخريطة سمات الخط حرارية ومقاييس للخطّ.
 WHAT COMES NEXT|השלב הבא|ما الخطوة التالية
 Building an Arabic research dataset.|בניית מאגר מחקרי בערבית.|بناء مجموعة بيانات بحثية بالعربية.
 After collecting and reviewing labeled Arabic handwriting, we plan to evaluate the existing model, fine-tune it, and compare performance. Training, validation, and test sets will be separated by writer. We will also examine how adaptation affects Hebrew performance.|לאחר איסוף ובדיקת דוגמאות מתויגות בערבית, נבצע הערכה של המודל הקיים, כוונון עדין והשוואת ביצועים. הכותבים יופרדו בין קבוצות האימון, האימות והבדיקה. נבחן גם כיצד ההתאמה משפיעה על הביצועים בעברית.|بعد جمع عيّنات عربية موسومة ومراجعتها، نخطّط لتقييم النموذج الحالي وضبطه ومقارنة أدائه. سيُفصل الكتّاب بين مجموعات التدريب والتحقّق والاختبار. وسنفحص أيضًا تأثير التكييف على الأداء بالعبرية.
@@ -186,4 +186,4 @@ Play video|הפעלת הסרטון|تشغيل الفيديو
 Pause video|השהיית הסרטון|إيقاف الفيديو مؤقتًا
 Video unavailable|הסרטון אינו זמין|الفيديو غير متاح
 
-Warmer colors show writing regions that raised the model score in a masking test.|צבעים חמים מסמנים אזורי כתב שהעלו את ציון המודל בבדיקת הסתרה.|تشير الألوان الدافئة إلى مناطق من الكتابة رفعت درجة النموذج في اختبار الإخفاء.
+Red shows the strongest positive contribution to the model score in this image.|אדום מציין את התרומה החיובית החזקה ביותר לציון המודל בתמונה זו.|يشير الأحمر إلى أقوى مساهمة إيجابية في درجة النموذج في هذه الصورة.

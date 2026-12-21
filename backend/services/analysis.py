@@ -1,10 +1,10 @@
-"""Runs the handwriting model, metrics, and regional occlusion explanation."""
+"""Runs the handwriting model, measurements, and Grad-CAM visualization."""
 import base64
 import math
 from pathlib import Path
 from threading import Lock
 
-from ..model.bilstm_loader import CLASSIFICATION_CUTOFF, load_model
+from ..model.bilstm_loader import CLASSIFICATION_CUTOFF, load_gradcam_models
 
 model_lock = Lock()
 
@@ -13,7 +13,7 @@ def encode_image(path):
     return base64.b64encode(path.read_bytes()).decode("ascii")
 
 
-def score_and_heatmap(batch, model):
+def score_and_heatmap(batch, model, handwriting=None):
     import numpy as np
 
     scores, original_logits = model(batch, training=False)
@@ -27,14 +27,18 @@ def score_and_heatmap(batch, model):
         for column, xs in enumerate(columns):
             block = (slice(ys[0], ys[-1] + 1), slice(xs[0], xs[-1] + 1))
             # In the trained model's inverted frame, -1 is blank paper.
-            if np.any(image[block][..., 0] > 0):
+            eligible = handwriting[block] if handwriting is not None else image[block][..., 0] > 0
+            if np.any(eligible):
                 regions.append((row, column, block))
 
     for start in range(0, len(regions), 8):
         chunk = regions[start:start + 8]
         masked = np.repeat(batch, len(chunk), axis=0)
         for index, (_, _, block) in enumerate(chunk):
-            masked[index][block] = -1
+            if handwriting is None:
+                masked[index][block] = -1
+            else:
+                masked[index][block][handwriting[block]] = -1
         _, masked_logits = model(masked, training=False)
         drops = original_logit - masked_logits.numpy()[:, 0]
         for (row, column, _), drop in zip(chunk, drops):
@@ -48,23 +52,25 @@ def score_and_heatmap(batch, model):
 
 
 def analyze_image(source, temp):
-    from ..model.features import extractions
-    from ..model.heatmaps import save_handwriting_heatmap
+    from ..model.features import extractions, handwriting_mask
+    from ..model.heatmaps import gradcam_for_checkpoint, save_handwriting_heatmap
     from ..model.preprocessing import PreprocConfig, preprocess_steps, to_model_input
 
     cfg = PreprocConfig()
     steps = preprocess_steps(source, cfg)
+    gray = steps["gray"]
+    ink = handwriting_mask(gray)
     batch = to_model_input(steps["final_u8"])[None, ...]
     with model_lock:
-        score, attention = score_and_heatmap(batch, load_model())
+        score, attention = gradcam_for_checkpoint(batch, *load_gradcam_models())
     if not math.isfinite(score) or not 0 <= score <= 1:
         raise ValueError("Unexpected model output")
 
     annotated = Path(temp, "annotated.png")
-    _, lines, below, above, gaps, large_gaps, words, _ = extractions(
-        str(source), output_path=str(annotated)
-    )
     heatmap = Path(temp, "heatmap.png")
+    _, lines, below, above, gaps, large_gaps, words, _ = extractions(
+        str(source), output_path=str(annotated), gray=gray, ink=ink,
+    )
     save_handwriting_heatmap(str(source), attention, steps, cfg, str(heatmap))
 
     return {

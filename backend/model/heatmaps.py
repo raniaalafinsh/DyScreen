@@ -9,6 +9,23 @@ import tensorflow as tf
 
 from .Model_V3 import INPUT_H, INPUT_W, gentle_preprocessing
 
+
+def gradcam_for_checkpoint(batch, encoder, head):
+    """Explain the dysgraphia logit using the checkpoint's spatial encoder."""
+    spatial = encoder(batch, training=False)
+    with tf.GradientTape() as tape:
+        tape.watch(spatial)
+        scores, logits = head(spatial, training=False)
+        target = logits[0, 0]
+    gradients = tape.gradient(target, spatial)
+    if gradients is None:
+        raise RuntimeError("Grad-CAM target is disconnected from the spatial encoder")
+    weights = tf.reduce_mean(gradients[0], axis=(0, 1))
+    attention = tf.nn.relu(tf.reduce_sum(spatial[0] * weights, axis=-1))
+    attention = tf.math.divide_no_nan(attention, tf.reduce_max(attention))
+    return float(scores[0, 0]), attention.numpy()
+
+
 def prepare_image_for_gradcam(image_path):
     """Load image from disk and preprocess for the model."""
     img_raw = cv2.imread(image_path)
@@ -159,14 +176,7 @@ def save_handwriting_heatmap(img_path, attention, steps, cfg, save_path):
         interpolation=cv2.INTER_LINEAR,
     )
 
-    # Fade the rectangle's edges while leaving the interior continuous.
-    # Each heatmap cell summarizes a region of the input.
-    crop_mask = np.zeros(ink.shape, dtype=np.float32)
-    crop_mask[y0:y1, x0:x1] = 1
-    edge_width = max(1, min(x1 - x0, y1 - y0) / 30)
-    mask = cv2.GaussianBlur(crop_mask, (0, 0), edge_width)
     save_heatmap_only(
-        img_path, aligned, save_path, max_alpha=0.5, fade_exponent=0.7,
-        display_size=(width, height), opacity_mask=mask,
+        img_path, aligned, save_path, display_size=(width, height),
     )
 
