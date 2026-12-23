@@ -9,6 +9,10 @@ from ..model.bilstm_loader import CLASSIFICATION_CUTOFF, load_gradcam_models
 model_lock = Lock()
 
 
+class InsufficientHandwriting(ValueError):
+    pass
+
+
 def encode_image(path):
     return base64.b64encode(path.read_bytes()).decode("ascii")
 
@@ -53,24 +57,28 @@ def score_and_heatmap(batch, model, handwriting=None):
 
 def analyze_image(source, temp):
     from ..model.features import extractions, handwriting_mask
-    from ..model.heatmaps import gradcam_for_checkpoint, save_handwriting_heatmap
     from ..model.preprocessing import PreprocConfig, preprocess_steps, to_model_input
 
     cfg = PreprocConfig()
     steps = preprocess_steps(source, cfg)
     gray = steps["gray"]
     ink = handwriting_mask(gray)
-    batch = to_model_input(steps["final_u8"])[None, ...]
-    with model_lock:
-        score, attention = gradcam_for_checkpoint(batch, *load_gradcam_models())
-    if not math.isfinite(score) or not 0 <= score <= 1:
-        raise ValueError("Unexpected model output")
-
     annotated = Path(temp, "annotated.png")
     heatmap = Path(temp, "heatmap.png")
     _, lines, below, above, gaps, large_gaps, words, _ = extractions(
         str(source), output_path=str(annotated), gray=gray, ink=ink,
     )
+    # A paragraph has repeated text-like regions across multiple baselines.
+    if len(lines) < 3 or words < 6:
+        raise InsufficientHandwriting()
+
+    from ..model.heatmaps import gradcam_for_checkpoint, save_handwriting_heatmap
+
+    batch = to_model_input(steps["final_u8"])[None, ...]
+    with model_lock:
+        score, attention = gradcam_for_checkpoint(batch, *load_gradcam_models())
+    if not math.isfinite(score) or not 0 <= score <= 1:
+        raise ValueError("Unexpected model output")
     save_handwriting_heatmap(str(source), attention, steps, cfg, str(heatmap))
 
     return {

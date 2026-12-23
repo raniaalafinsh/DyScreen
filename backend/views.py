@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 from django.http import JsonResponse
 from PIL import Image, ImageOps, UnidentifiedImageError
 
-from .services.analysis import analyze_image
+from .services.analysis import InsufficientHandwriting, analyze_image
 
 logger = logging.getLogger(__name__)
 max_upload_bytes = 10 * 1024 * 1024
@@ -62,6 +62,8 @@ def analyze(request):
 
         try:
             return respond(analyze_image(source, temp))
+        except InsufficientHandwriting:
+            return respond({'error': 'insufficient_handwriting'}, 422)
         except Exception:
             logger.exception("Handwriting analysis failed")
             return respond({"error": "analysis_failed"}, 500)

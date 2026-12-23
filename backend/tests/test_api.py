@@ -5,7 +5,7 @@ from unittest.mock import patch
 
 from django.core.files.uploadedfile import SimpleUploadedFile
 from django.test import SimpleTestCase
-from PIL import Image
+from PIL import Image, ImageDraw
 
 from backend.model.bilstm_loader import CLASSIFICATION_CUTOFF
 from backend.tests.fixtures import sample_image
@@ -48,6 +48,29 @@ class AnalysisApiTests(SimpleTestCase):
                 response = self.client.post(self.path, {"photo": self.upload(data)})
                 self.assertEqual(response.status_code, 400)
                 self.assertEqual(response.json()["error"], "invalid_photo")
+
+    def test_blank_and_non_text_images_are_rejected_before_inference(self):
+        blank = Image.new("RGB", (480, 320), "white")
+        ruled = blank.copy()
+        for y in (60, 120, 180, 240):
+            ImageDraw.Draw(ruled).line((20, y, 460, y), fill="black", width=2)
+        drawing = blank.copy()
+        ImageDraw.Draw(drawing).ellipse((145, 80, 330, 255), fill="black")
+
+        sparse_marks = blank.copy()
+        draw = ImageDraw.Draw(sparse_marks)
+        for y in (95, 200):
+            for x in (90, 185, 280, 375):
+                draw.rectangle((x, y, x + 22, y + 16), fill="black")
+
+        with patch("backend.services.analysis.load_gradcam_models") as load:
+            for label, image in (("blank", blank), ("ruled", ruled), ("drawing", drawing), ("sparse", sparse_marks)):
+                with self.subTest(image=label), BytesIO() as output:
+                    image.save(output, format="PNG")
+                    response = self.client.post(self.path, {"photo": self.upload(output.getvalue())})
+                    self.assertEqual(response.status_code, 422)
+                    self.assertEqual(response.json(), {"error": "insufficient_handwriting"})
+        load.assert_not_called()
 
     def test_rejects_image_over_pixel_limit(self):
         with BytesIO() as output:

@@ -1,6 +1,6 @@
 // Language selection and image upload; Arabic previews never use the Hebrew model.
 import { useLanguage } from "../language.jsx";
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import { paragraph } from "../sample.js";
 
 export default function SampleUpload({
@@ -16,6 +16,11 @@ export default function SampleUpload({
   const { t } = useLanguage();
 
   const input = useRef(null);
+  const alert = useRef(null);
+
+  useEffect(() => {
+    if (error) alert.current?.scrollIntoView({ block: "nearest" });
+  }, [error]);
   return (
     <>
       <div className="try-intro">
@@ -81,6 +86,11 @@ export default function SampleUpload({
             {t(
               " Arabic analysis is not available yet. You can preview your sample here; it will not be sent to the Hebrew model. ",
             )}
+          </p>
+        )}
+        {error && (
+          <p className="sample-requirement sample-error" role="alert" ref={alert}>
+            {t(error)}
           </p>
         )}
         <input
@@ -165,11 +175,6 @@ export default function SampleUpload({
         {busy && (
           <p role="status" className="muted">
             {t(" Generating the model score, measurements, and heatmap. ")}
-          </p>
-        )}
-        {error && (
-          <p className="error" role="alert">
-            {t(error)}
           </p>
         )}
       </div>

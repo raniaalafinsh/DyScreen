@@ -88,10 +88,17 @@ export default function App() {
         body: data,
         signal: controller.signal,
       });
-      if (response.status === 422)
-        throw new Error(
-          "Arabic analysis is not available yet. Please select a Hebrew sample for the current model.",
-        );
+      if (response.status === 422) {
+        const { error } = await response.json();
+        if (error === "insufficient_handwriting") {
+          throw new Error("Not enough handwriting detected. Upload a clear photo of a handwritten paragraph.");
+        }
+        if (error === "arabic_model_not_available") {
+          throw new Error(
+            "Arabic analysis is not available yet. Please select a Hebrew sample for the current model.",
+          );
+        }
+      }
       if (response.status === 502)
         throw new Error(
           "Django is unavailable. Start the analysis server on your PC, then try again.",

@@ -746,5 +746,9 @@
   "Red shows the strongest positive contribution to the model score in this image.": {
     "he": "אדום מציין את התרומה החיובית החזקה ביותר לציון המודל בתמונה זו.",
     "ar": "يشير الأحمر إلى أقوى مساهمة إيجابية في درجة النموذج في هذه الصورة."
+  },
+  "Not enough handwriting detected. Upload a clear photo of a handwritten paragraph.": {
+    "he": "לא זוהה מספיק כתב יד. העלו תמונה ברורה של פסקה בכתב יד.",
+    "ar": "لم يُكتشف قدر كافٍ من الكتابة اليدوية. ارفعوا صورة واضحة لفقرة مكتوبة بخط اليد."
   }
 }

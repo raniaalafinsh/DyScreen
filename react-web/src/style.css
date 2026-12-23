@@ -2345,3 +2345,16 @@ html[lang="he"], [lang="he"] { font-family: var(--font-hebrew); }
   .site-shell .minimal-header { border-radius: 999px; padding-inline: 18px; }
 }
 @media print { .site-shell::after { display: none; } }
+
+.sample-requirement {
+  margin-block: 12px;
+  color: #9f2525;
+  font-weight: 600;
+}
+
+.sample-error {
+  background: #fff0ef;
+  border-inline-start: 3px solid #ad3333;
+  border-radius: 8px;
+  padding: 12px 16px;
+}

@@ -28,6 +28,13 @@ Future<Map<String, dynamic>> analyzeHandwriting(Uint8List photo) async {
         .send(request)
         .then(http.Response.fromStream)
         .timeout(const Duration(minutes: 2));
+    if (response.statusCode == 422 &&
+        (jsonDecode(response.body) as Map<String, dynamic>)['error'] ==
+            'insufficient_handwriting') {
+      throw const AnalysisFailure(
+        'Not enough handwriting detected. Upload a clear photo of a handwritten paragraph.',
+      );
+    }
     if (response.statusCode == 502) {
       throw const AnalysisFailure(
         'The Django server is unavailable. Start the backend and try again.',
